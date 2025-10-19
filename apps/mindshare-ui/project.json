@@ -1,0 +1,9 @@
+{
+  "name": "mindshare-ui",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/mindshare-ui/src",
+  "projectType": "application",
+  "tags": [
+    "scope:mindshare-ui"
+  ]
+}

@@ -5,6 +5,7 @@ import { CSSProperties, useMemo } from 'react';
 import Jazzicon, { jsNumberForAddress } from 'react-jazzicon';
 
 import agentsFun from '../assets/agent-agentsfun-logo.png';
+import mindshareLogo from '../assets/agent-mindshare-logo.png';
 import modiusLogo from '../assets/agent-modius-logo.png';
 import optimusLogo from '../assets/agent-optimus-logo.png';
 import traderLogo from '../assets/agent-predict-logo.png';
@@ -24,6 +25,7 @@ const AgentTypes = {
   optimus: 'optimus',
   trader: 'trader',
   agentsFun: 'agentsFun',
+  mindshare: 'mindshare',
 } as const;
 
 type AgentType = (typeof AgentTypes)[keyof typeof AgentTypes];
@@ -62,6 +64,12 @@ const useAgentType = (agentType: string) =>
           agentLogo: agentsFun,
           agentDetails: { agent: 'Agents.fun', desc: 'Agent Economy' },
           userDetails: { desc: 'Agents.fun agent' },
+        };
+      case AgentTypes.mindshare:
+        return {
+          agentLogo: mindshareLogo,
+          agentDetails: { agent: 'Mindshare', desc: 'Agent Economy' },
+          userDetails: { desc: 'Mindshare agent' },
         };
       default:
         throw new Error('Unsupported agent type');
